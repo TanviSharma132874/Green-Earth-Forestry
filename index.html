@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GreenEarth Forestry — Home</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-light">
+  <div class="container">
+    <a class="navbar-brand brand" href="index.html">GreenEarth Forestry</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMain">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+      <a class="btn btn-outline-success ms-3 d-none d-lg-inline-block" href="contact.html">Request Quote</a>
+    </div>
+  </div>
+</nav>
+
+
+<section class="hero">
+  <div class="container">
+    <div class="row g-4 align-items-center">
+      <div class="col-lg-6">
+        <div class="hero-card">
+          <h1>Protecting forests, empowering communities</h1>
+          <p class="lead">GreenEarth Forestry provides sustainable forest management, afforestation, and conservation services for landowners, governments, and communities.</p>
+          <p>
+            <a class="btn btn-primary me-2" href="services.html">Our Services</a>
+            <a class="btn btn-outline-secondary" href="projects.html">View Projects</a>
+          </p>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <img src="images/hero.jpg" alt="Forest" class="img-fluid rounded">
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="py-5">
+  <div class="container">
+    <h2 class="section-title">Our Core Services</h2>
+    <div class="row g-4">
+      <div class="col-md-3">
+        <div class="card card-custom p-3 h-100">
+          <div class="service-icon mb-3">A</div>
+          <h5>Afforestation</h5>
+          <p class="text-muted">Site planning, native species selection and plantation management.</p>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card card-custom p-3 h-100">
+          <div class="service-icon mb-3">T</div>
+          <h5>Timber Management</h5>
+          <p class="text-muted">Sustainable harvesting plans and yield forecasting.</p>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card card-custom p-3 h-100">
+          <div class="service-icon mb-3">C</div>
+          <h5>Conservation</h5>
+          <p class="text-muted">Habitat restoration and biodiversity projects.</p>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card card-custom p-3 h-100">
+          <div class="service-icon mb-3">G</div>
+          <h5>GIS & Assessment</h5>
+          <p class="text-muted">Mapping, soil surveys and carbon stock measurement.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="py-5 bg-white">
+  <div class="container">
+    <h2 class="section-title">Recent Projects</h2>
+    <div class="row g-3 gallery">
+      <div class="col-md-4"><img src="images/project1.jpg" alt="P1" class="rounded"></div>
+      <div class="col-md-4"><img src="images/project2.jpg" alt="P2" class="rounded"></div>
+      <div class="col-md-4"><img src="images/project3.jpg" alt="P3" class="rounded"></div>
+    </div>
+    <div class="mt-3"><a href="projects.html">See all projects →</a></div>
+  </div>
+</section>
+
+
+<section class="py-5">
+  <div class="container">
+    <h2 class="section-title">From Our Blog</h2>
+    <div class="row g-3">
+      <div class="col-md-6">
+        <div class="post-card bg-white p-3 card-custom">
+          <h5>Choosing Native Seedlings</h5>
+          <p class="text-muted">Tips to increase survival rates in mixed plantings.</p>
+          <a href="blog.html">Read more →</a>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="post-card bg-white p-3 card-custom">
+          <h5>Carbon Credits Explained</h5>
+          <p class="text-muted">How forests contribute to carbon projects.</p>
+          <a href="blog.html">Read more →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container d-flex justify-content-between align-items-center">
+    <div>© <span id="year">2025</span> GreenEarth Forestry</div>
+    <div><a href="#" class="me-2">Twitter</a><a href="#" class="me-2">LinkedIn</a></div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/scripts.js"></script>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
